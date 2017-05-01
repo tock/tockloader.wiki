@@ -7,7 +7,7 @@ Goals:
 2. Before programming the kernel, check that it is going on a supported board.
 3. Apps are completely board agnostic.
 4. Apps are compiled once and can be programmed onto any board.
-5. Apps are also check to make sure they are being flashed on to a reasonable board.
+5. Apps are also checked to make sure they are being flashed on to a reasonable board.
 
 
 Steps:
